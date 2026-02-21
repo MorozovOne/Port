@@ -1,0 +1,615 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Вагаб Хизриев — Product Lead / Fractional CPO</title>
+  <meta
+    name="description"
+    content="Вагаб Хизриев — Product Lead / Fractional CPO. Путь от UX/UI дизайнера до ownership, запуск MVP, GTM, unit-экономика и подготовка стартапов к инвестициям."
+  />
+
+  <!-- Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --bg: #f7f7f5;
+      --card: #ffffff;
+      --text: #111111;
+      --muted: #6f6f6f;
+      --line: #e8e8e5;
+      --accent: #111111;
+      --max: 1080px;
+      --radius: 18px;
+
+      /* Уменьшенная межбуквенность */
+      --tracking-tight: -0.03em;
+      --tracking-base: -0.018em;
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      letter-spacing: var(--tracking-base);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 24px;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 12px 0 20px;
+    }
+
+    .brand {
+      font-weight: 700;
+      letter-spacing: var(--tracking-tight);
+      font-size: 14px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 16px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: calc(var(--radius) + 4px);
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 24px;
+    }
+
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--muted);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 7px 10px;
+      margin-bottom: 14px;
+      background: #fafaf9;
+    }
+
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: #111;
+      opacity: 0.75;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(28px, 5vw, 48px);
+      line-height: 0.95;
+      letter-spacing: -0.045em;
+      font-weight: 800;
+    }
+
+    .subtitle {
+      margin-top: 10px;
+      font-size: 16px;
+      color: var(--muted);
+      line-height: 1.45;
+      max-width: 60ch;
+    }
+
+    .hero-actions {
+      margin-top: 18px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid var(--line);
+      transition: 0.15s ease;
+      background: #fff;
+    }
+
+    .btn.primary {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .hero-side {
+      display: grid;
+      gap: 10px;
+      align-content: start;
+    }
+
+    .stat {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px;
+      background: #fbfbfa;
+    }
+
+    .stat .label {
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 6px;
+    }
+
+    .stat .value {
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: var(--tracking-tight);
+      line-height: 1.15;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    .section-title {
+      margin: 0 0 10px 0;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: var(--tracking-tight);
+    }
+
+    .section-sub {
+      margin: 0 0 14px 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    .about-text {
+      margin: 0;
+      color: #202020;
+      line-height: 1.55;
+      font-size: 14px;
+    }
+
+    .roadmap {
+      display: grid;
+      gap: 10px;
+    }
+
+    .step {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px;
+      background: #fcfcfb;
+    }
+
+    .step .years {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 5px;
+      font-weight: 600;
+    }
+
+    .step .text {
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    .timeline {
+      margin-top: 16px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .job {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px;
+    }
+
+    .job-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+
+    .job-title {
+      font-weight: 700;
+      letter-spacing: var(--tracking-tight);
+      font-size: 15px;
+    }
+
+    .job-role {
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 2px;
+    }
+
+    .job-date {
+      font-size: 12px;
+      color: var(--muted);
+      white-space: nowrap;
+      align-self: start;
+    }
+
+    .job ul {
+      margin: 8px 0 0 0;
+      padding-left: 18px;
+      color: #232323;
+    }
+
+    .job li {
+      margin: 6px 0;
+      line-height: 1.4;
+      font-size: 13px;
+    }
+
+    .result {
+      margin-top: 10px;
+      border-top: 1px dashed var(--line);
+      padding-top: 10px;
+      font-size: 13px;
+      line-height: 1.4;
+    }
+
+    .result strong {
+      letter-spacing: var(--tracking-tight);
+    }
+
+    .links {
+      display: grid;
+      gap: 10px;
+    }
+
+    .link-item {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px;
+      background: #fcfcfb;
+    }
+
+    .link-item .meta {
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 4px;
+    }
+
+    .link-item .title {
+      font-weight: 600;
+      font-size: 14px;
+      line-height: 1.35;
+      letter-spacing: var(--tracking-tight);
+    }
+
+    .footer {
+      margin-top: 16px;
+      border-top: 1px solid var(--line);
+      padding: 16px 0 8px;
+      color: var(--muted);
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .anchor {
+      scroll-margin-top: 16px;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .wrap {
+        padding: 14px;
+      }
+
+      .hero,
+      .card {
+        padding: 16px;
+        border-radius: 14px;
+      }
+
+      .nav {
+        padding-top: 6px;
+      }
+
+      .nav-links {
+        gap: 10px;
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <div class="brand">Вагаб Хизриев</div>
+      <nav class="nav-links">
+        <a href="#about">Обо мне</a>
+        <a href="#roadmap">Roadmap</a>
+        <a href="#experience">Опыт</a>
+        <a href="#links">Ссылки</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <div class="kicker"><span class="dot"></span> Product Lead / Fractional CPO</div>
+        <h1>Ownership-driven продуктовый лидер</h1>
+        <p class="subtitle">
+          От UX/UI и MVP до GTM, unit-экономики и инвестиционной подготовки.
+          Фокус на жизнеспособности продукта, скорости обучения команды и выходе на рынок.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#experience">Смотреть опыт</a>
+          <a class="btn" href="#links">Публикации</a>
+        </div>
+      </div>
+
+      <aside class="hero-side">
+        <div class="stat">
+          <div class="label">Текущий фокус</div>
+          <div class="value">Fractional CPO / Product Ownership</div>
+        </div>
+        <div class="stat">
+          <div class="label">Сильные стороны</div>
+          <div class="value">GTM • Lean • Kanban • Финмодели • MVP</div>
+        </div>
+        <div class="stat">
+          <div class="label">Результаты</div>
+          <div class="value">Oxford Grant £40k • Оценка $1.5M • Первые платящие клиенты</div>
+        </div>
+      </aside>
+    </section>
+
+    <div class="grid">
+      <section id="about" class="card anchor">
+        <h2 class="section-title">Обо мне</h2>
+        <p class="section-sub">Путь в Ownership</p>
+        <p class="about-text">
+          Я прошел путь от UX/UI дизайнера в небольших стартапах до роли Fractional CPO и владельца собственных продуктов.
+          Мой фокус сместился с интерфейсов на продуктовые смыслы, бизнес-процессы и unit-экономику.
+          Я не просто проектирую решения — я отвечаю за их жизнеспособность, GTM и инвестиционную привлекательность.
+        </p>
+      </section>
+
+      <section id="roadmap" class="card anchor">
+        <h2 class="section-title">Roadmap роста</h2>
+        <p class="section-sub">Ключевые этапы развития</p>
+        <div class="roadmap">
+          <div class="step">
+            <div class="years">2021–2022</div>
+            <div class="text">Старт в UX/UI. Быстрый вход в коммерческие продукты и запуск первых MVP.</div>
+          </div>
+          <div class="step">
+            <div class="years">2022–2024</div>
+            <div class="text">Рост до Product Designer в e-commerce, B2B/B2C и внутренних инструментах.</div>
+          </div>
+          <div class="step">
+            <div class="years">2024–2025</div>
+            <div class="text">Усиление продуктовой экспертизы в Яндексе. Полный цикл ownership: от гипотезы до delivery.</div>
+          </div>
+          <div class="step">
+            <div class="years">2025–н.в.</div>
+            <div class="text">Переход в стратегическую роль: Fractional Product Owner / CPO. Стартапы, финмодели, инвестиционная подготовка.</div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section id="experience" class="anchor">
+      <div class="timeline">
+        <article class="job">
+          <div class="job-head">
+            <div>
+              <div class="job-title">Logos (logos.ac)</div>
+              <div class="job-role">Fractional CPO</div>
+            </div>
+            <div class="job-date">Сентябрь 2025 — настоящее время</div>
+          </div>
+          <ul>
+            <li>Трансформировал продукт из идеи в инвестиционно-привлекательный актив.</li>
+            <li>Превратил неформальную команду в структурированный стартап с ролями и зонами ответственности.</li>
+            <li>Внедрил Lean и Kanban, сократив путь от гипотезы до реализации.</li>
+            <li>Разработал продуктовую документацию, Value Proposition и GTM-стратегию.</li>
+            <li>Спроектировал финансовую модель с 3 сценариями развития.</li>
+          </ul>
+          <div class="result"><strong>Результат:</strong> грант £40k от Oxford и оценка $1.5M от венчурных аналитиков.</div>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <div>
+              <div class="job-title">Selfwork</div>
+              <div class="job-role">Fractional Head of Product Design</div>
+            </div>
+            <div class="job-date">Сентябрь 2025 — настоящее время</div>
+          </div>
+          <ul>
+            <li>Пересобрал дизайн-систему и логику ключевых сценариев, убрал критические UX-барьеры.</li>
+            <li>Внедрил цикл Build–Measure–Learn для регулярной проверки гипотез.</li>
+          </ul>
+          <div class="result"><strong>Результат:</strong> MVP за 3 месяца и первая рыночная выручка вместе с командой.</div>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <div>
+              <div class="job-title">Storycraft</div>
+              <div class="job-role">Product Owner (Founder-track)</div>
+            </div>
+            <div class="job-date">Июль 2025 — Декабрь 2025</div>
+          </div>
+          <ul>
+            <li>За 2 недели протестировал базовую гипотезу и запустил канал Acquisition через соцсети.</li>
+            <li>Сформировал команду и довел продукт до MVP после стратегического пивота.</li>
+            <li>Принимал решения на основе метрик, обратной связи адвайзеров и бизнес-ангелов.</li>
+            <li>Настроил первые продуктовые процессы и маркетинговую стратегию.</li>
+          </ul>
+          <div class="result"><strong>Результат:</strong> первые платящие клиенты и подтвержденный интерес рынка.</div>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <div>
+              <div class="job-title">Yandex (Яндекс Образование)</div>
+              <div class="job-role">Product Designer</div>
+            </div>
+            <div class="job-date">Декабрь 2024 — Август 2025</div>
+          </div>
+          <ul>
+            <li>Работал над редизайном Лицея Яндекса (Desktop & Mobile).</li>
+            <li>Вел задачи по полному продуктовому циклу от лида.</li>
+            <li>Проводил реальные исследования на основной ЦА.</li>
+          </ul>
+          <div class="result"><strong>Результат:</strong> оптимизация UX ключевых сценариев и рост целостности интерфейсов платформы.</div>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <div>
+              <div class="job-title">Mediann.dev</div>
+              <div class="job-role">Product Designer</div>
+            </div>
+            <div class="job-date">Сентябрь 2023 — Сентябрь 2024</div>
+          </div>
+          <ul>
+            <li>Проектировал интерфейсы для маркетплейса блогеров, аукционной платформы и обмена валют.</li>
+            <li>Перестроил внутренний дизайн-процесс, ускорив цикл обратной связи и выпуска фич.</li>
+          </ul>
+          <div class="result"><strong>Результат:</strong> упрощение критических флоу (ставки, обмен) и сокращение времени согласования.</div>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <div>
+              <div class="job-title">05ru</div>
+              <div class="job-role">Product Designer</div>
+            </div>
+            <div class="job-date">Февраль 2022 — Август 2023</div>
+          </div>
+          <ul>
+            <li>Проектировал внутреннюю HR CRM и редизайн карьерной страницы компании.</li>
+            <li>Использовал дизайн как инструмент влияния на бизнес-метрики.</li>
+          </ul>
+          <div class="result"><strong>Результат:</strong> конверсия карьерной страницы выросла с 0.5% до 5.4%.</div>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <div>
+              <div class="job-title">Cron</div>
+              <div class="job-role">UX/UI Designer</div>
+            </div>
+            <div class="job-date">Май 2021 — Февраль 2022</div>
+          </div>
+          <ul>
+            <li>Участвовал в проектировании гос. системы закупок и запуске travel-tech продукта.</li>
+            <li>Разработал интерфейсы для foodtech-сервиса доставки (сайт + мобильная версия).</li>
+          </ul>
+          <div class="result"><strong>Результат:</strong> ранние запуски достигли выручки 1 млн ₽/мес.</div>
+        </article>
+      </div>
+    </section>
+
+    <div class="grid">
+      <section id="links" class="card anchor">
+        <h2 class="section-title">Публикации и ссылки</h2>
+        <p class="section-sub">Публичные материалы</p>
+        <div class="links">
+          <div class="link-item">
+            <div class="meta">VC.ru</div>
+            <div class="title">«Как продакт-дизайнер запустил стартап: мой путь фаундера»</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">Что я делаю сейчас</h2>
+        <p class="section-sub">Формат работы</p>
+        <div class="links">
+          <div class="link-item">
+            <div class="meta">Fractional CPO</div>
+            <div class="title">Стратегия продукта, GTM, метрики, unit-экономика, инвестиционная упаковка</div>
+          </div>
+          <div class="link-item">
+            <div class="meta">Product Leadership</div>
+            <div class="title">Процессы команды, Lean/Kanban, цикл гипотез и delivery</div>
+          </div>
+          <div class="link-item">
+            <div class="meta">Founder-track</div>
+            <div class="title">Запуск MVP, пивоты, проверка спроса и первые деньги</div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="footer">
+      <span>2026 | Вагаб Хизриев</span>
+      <span>Minimal landing / Inter / Tight tracking</span>
+    </footer>
+  </div>
+</body>
+</html>
